@@ -17,7 +17,8 @@ Here users can keep track of numeric scores.
 ### Tournament
 Here users create their own bracket system to make a tournament.
 
-![Tournament Bracket](https://github.com/jordanchip/game-utilities-app/tree/master/wiki_photos/tournament.PNG)
+![Tournament Bracket](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/tournament.PNG)
+
 
 The '+' icon doubles the amount of players in the tournament.
 
