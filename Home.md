@@ -91,7 +91,7 @@ Given more time, here are several things we would like to expand upon:
 * Ability to save multiple different tournaments for a single user
 * Interactivity between the tournament page and the scoreboard page
 * Better design for homepage
-* Constant indication for who is logged in
+* Persistent indication for who is logged in
 * Ability to vote for the best idea (possibly a like system)
 * Limits to how many people you can add to a tournament (max 128)
 * "Created by" subbar at the bottom of the page
