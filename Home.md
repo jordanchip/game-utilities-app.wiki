@@ -7,12 +7,17 @@ This website is a composition of several helpful game utilities for game lovers 
 Basic functionality is present in each part of the website:
 ### Ideas
 Any visitor to the site can submit an idea, which consists of a title and a description.  All visitors can see these posts to find great game ideas.  These ideas can be deleted as well by a user.
+![Adding an idea](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/addingidea.PNG)
+
+![Posting an idea](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/ideaposted.PNG)
 
 ### Dice
 Several different kinds of dice are present here to be used as needed, including a 4, 6, 8, 10, 12, 16, and 20 sided dice.  Up to 5 dice may be rolled at once.
+![Thrown Die](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/dice.PNG)
 
 ### Scoreboard
-Here users can keep track of numeric scores.
+Here users can keep track of numeric scores, and add players as needed, or reset the entire scoreboard.
+![Example Scoreboard](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/scoreboard.PNG)
 
 ### Tournament
 Here users create their own bracket system to make a tournament.
@@ -31,11 +36,17 @@ Tournaments can be saved if the user logs in.  The last used tournament will be 
 ### Login
 Users can login to enable additional functionality (mainly saving data).
 
+![Successful login](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/login.PNG)
+
 ### Register
 Allows the user to create themselves as a user.  Duplicate usernames will be rejected.
 
+![Successful Register](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/register.PNG)
+
 ### Logout
 Logs a user out if they already are signed in.  Displays an error message if no user is currently signed in.
+
+![Successful Logout](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/logout.PNG)
 
 
 
