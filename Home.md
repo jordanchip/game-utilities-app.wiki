@@ -7,8 +7,11 @@ This website is a composition of several helpful game utilities for game lovers 
 Basic functionality is present in each part of the website:
 ### Ideas
 Any visitor to the site can submit an idea, which consists of a title and a description.  All visitors can see these posts to find great game ideas.  These ideas can be deleted as well by a user.
+
+Adding an idea:
 ![Adding an idea](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/addingidea.PNG)
 
+Posting an idea:
 ![Posting an idea](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/ideaposted.PNG)
 
 ### Dice
@@ -60,14 +63,25 @@ Successful logout:
 
 # Database Schema
 
-## Users
+### Users
+    name: String,
+    username: {type: String, index: true, unique: true},
+    password_hash: String,
 
-## Ideas
+### Ideas
+    title: String,
+    text: String,
+    index: String,
 
-## Scoreboard
+### Scoreboard
+    user: {type: ObjectId, ref: 'users'},
+    playerName: {type: String, unique: true},
+    score: {type: String}
 
-## Tournaments
-
+### Tournaments
+    user: {type: ObjectId, ref: 'users'},
+    title: String,
+    data: Mixed
 
 
 # Future Work
@@ -77,4 +91,9 @@ Given more time, here are several things we would like to expand upon:
 * Ability to save multiple different tournaments for a single user
 * Interactivity between the tournament page and the scoreboard page
 * Better design for homepage
-
+* Constant indication for who is logged in
+* Ability to vote for the best idea (possibly a like system)
+* Limits to how many people you can add to a tournament (max 128)
+* "Created by" subbar at the bottom of the page
+* Search bar to lookup specific ideas
+* More ability to style ideas
