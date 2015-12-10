@@ -16,9 +16,15 @@ Here users can keep track of numeric scores.
 
 ### Tournament
 Here users create their own bracket system to make a tournament.
+
+![Tournament Bracket](https://github.com/jordanchip/game-utilities-app/tree/master/wiki_photos/tournament.PNG)
+
 The '+' icon doubles the amount of players in the tournament.
+
 The '-' icon divides the number of players by 2.
+
 The 'de/se' icon changes the tournament from double elimination brackets to single elimination brackets.
+
 Tournaments can be saved if the user logs in.  The last used tournament will be brought up when the user visits the page again.
 
 ### Login
