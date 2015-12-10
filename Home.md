@@ -1,0 +1,37 @@
+Welcome to the game-utilities-app wiki!
+
+# Description
+This website is a composition of several helpful game utilities for game lovers everywhere.  Many times friends want to get together and enjoy a variety of games, but often they lack needed materials, like dice, or a scoreboard, or even a tournament bracket system.  As well, they want simply want a place to find interesting game ideas to try out, and then share their own ideas with the world.  This website has the answers to that.
+
+
+Basic functionality is present in each part of the website:
+### Ideas
+Any visitor to the site can submit an idea, which consists of a title and a description.  All visitors can see these posts to find great game ideas.  These ideas can be deleted as well by a user.
+
+### Dice
+Several different kinds of dice are present here to be used as needed, including a 4, 6, 8, 10, 12, 16, and 20 sided dice.  Up to 5 dice may be rolled at once.
+
+### Scoreboard
+Here users can keep track of numeric scores.
+
+### Tournament
+Here users create their own bracket system to make a tournament.
+The '+' icon doubles the amount of players in the tournament.
+The '-' icon divides the number of players by 2.
+The 'de/se' icon changes the tournament from double elimination brackets to single elimination brackets.
+Tournaments can be saved if the user logs in.  The last used tournament will be brought up when the user visits the page again.
+
+### Login
+Users can login to enable additional functionality (mainly saving data).
+
+### Register
+Allows the user to create themselves as a user.  Duplicate usernames will be rejected.
+
+### Logout
+Logs a user out if they already are signed in.  Displays an error message if no user is currently signed in.
+
+
+
+# Database Schema
+
+# Future Work
