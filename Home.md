@@ -34,4 +34,21 @@ Logs a user out if they already are signed in.  Displays an error message if no 
 
 # Database Schema
 
+## Users
+
+## Ideas
+
+## Scoreboard
+
+## Tournaments
+
+
+
 # Future Work
+
+Given more time, here are several things we would like to expand upon:
+* we would like to clean up many visual elements of the page, including a more interactive login/logout screen, removing the need for popups.
+* Ability to save multiple different tournaments for a single user
+* Interactivity between the tournament page and the scoreboard page
+* Better design for homepage
+
