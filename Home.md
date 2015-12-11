@@ -74,7 +74,6 @@ Successful logout:
     index: String,
 
 ### Scoreboard
-    user: {type: ObjectId, ref: 'users'},
     playerName: {type: String, unique: true},
     score: {type: String}
 
