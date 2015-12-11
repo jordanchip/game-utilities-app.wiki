@@ -15,19 +15,19 @@ Posting an idea:
 ![Posting an idea](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/ideaposted.PNG)
 
 ### Dice
-Several different kinds of dice are present here to be used as needed, including a 4, 6, 8, 10, 12, 16, and 20 sided dice.  Up to 5 dice may be rolled at once.
+Several different kinds of dice are present here to be used as needed, including a 4, 6, 8, 10, 12, 16, and 20 sided dice.  Up to 5 dice may be rolled at once.  The results are shown on screen, below the dice.
 
 Thrown Die:
 ![Thrown Die](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/dice.PNG)
 
 ### Scoreboard
-Here users can keep track of numeric scores, and add players as needed, or reset the entire scoreboard.
+Here users can keep track of numeric scores, and add players as needed, or reset the entire scoreboard.  Typing a number into the field and pressing update will change that user's score.  Currently, there is no delete player button, so reset needs to be used to start the scoreboard over.
 
 Example Scoreboard:
 ![Example Scoreboard](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/scoreboard.PNG)
 
 ### Tournament
-Here users create their own bracket system to make a tournament.
+Here users create their own bracket system to make a tournament.  The bracket will update dynamically depending on what scores players receive.  Winners will advance onto the next bracket, and 1st, 2nd, 3rd will be awarded once the tournament is over.  A valid user that has logged in can save their tournament to bring up later.
 
 Example Tournament Bracket:
 ![Tournament Bracket](https://github.com/jordanchip/game-utilities-app/blob/master/wiki_photos/tournament.PNG)
