@@ -68,20 +68,29 @@ Successful logout:
     username: {type: String, index: true, unique: true},
     password_hash: String,
 
+It stores the user information and it contains name of the user, username and password_hash.
+
+
 ### Ideas
     title: String,
     text: String,
     index: String,
 
+It stores data for the 'Ideas posts'. It stores basic information for the posts and it contains the title, text(content of the idea), and index.
+
 ### Scoreboard
     playerName: {type: String, unique: true},
     score: {type: String}
+
+It simply stores the name of the players and score in the scoreboard.
+
 
 ### Tournaments
     user: {type: ObjectId, ref: 'users'},
     title: String,
     data: Mixed
 
+It stores the tournament information. User for the which user saved the tournament information and the title for the tournament title. And data has the information that is needed for the tournament bracket.
 
 # Future Work
 
