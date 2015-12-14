@@ -94,7 +94,14 @@ It stores the tournament information. User for the which user saved the tourname
 
 # Future Work
 
-Given more time, here are several things we would like to expand upon:
+
+The roadmap for the future development would be like 
+1. Better User Interface for the user register/login. 
+2. More functions in tournament/scoreboard and they can work together. Results from tournaments be saved in the scoreboard.
+3. More functions for the users in Idea menu.
+
+Given more time, here are several functions/changes we would like to expand upon:
+
 * we would like to clean up many visual elements of the page, including a more interactive login/logout screen, removing the need for popups.
 * Ability to save multiple different tournaments for a single user
 * Interactivity between the tournament page and the scoreboard page
